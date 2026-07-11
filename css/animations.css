@@ -1,0 +1,559 @@
+/* ==========================================
+   ANIMATIONS.CSS
+   Luxury Biomedical Portfolio
+==========================================*/
+
+/* ==========================
+   LOADER ECG
+========================== */
+
+@keyframes pulse {
+
+    0% {
+        transform: scaleX(.2);
+        opacity: .3;
+    }
+
+    50% {
+        transform: scaleX(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scaleX(.2);
+        opacity: .3;
+    }
+
+}
+
+/* ==========================
+   FLOATING PROFILE
+========================== */
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+
+}
+
+.profile-card{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+/* ==========================
+   FLOATING GLASS CARDS
+========================== */
+
+@keyframes cardFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.card1{
+
+    animation:cardFloat 4s infinite ease-in-out;
+
+}
+
+.card2{
+
+    animation:cardFloat 5s infinite ease-in-out;
+
+}
+
+.card3{
+
+    animation:cardFloat 6s infinite ease-in-out;
+
+}
+
+/* ==========================
+   GLOWING BORDER
+========================== */
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 10px rgba(0,212,255,.15);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 40px rgba(0,212,255,.45);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 10px rgba(0,212,255,.15);
+
+    }
+
+}
+
+.profile-card{
+
+    animation:
+    floating 5s ease-in-out infinite,
+    glow 3s infinite;
+
+}
+
+/* ==========================
+   HERO TITLE
+========================== */
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.hero h1{
+
+    animation:slideUp 1s ease;
+
+}
+
+.small-title{
+
+    animation:slideUp .8s ease;
+
+}
+
+.typing{
+
+    animation:slideUp 1.2s ease;
+
+}
+
+.hero-text{
+
+    animation:slideUp 1.4s ease;
+
+}
+
+.hero-buttons{
+
+    animation:slideUp 1.6s ease;
+
+}
+
+/* ==========================
+   STATS
+========================== */
+
+@keyframes fadeScale{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+.stats div{
+
+    animation:fadeScale 1.8s;
+
+}
+
+/* ==========================
+   BUTTON HOVER
+========================== */
+
+.btn-primary,
+.btn-secondary{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn-primary::before,
+.btn-secondary::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:120%;
+
+    height:100%;
+
+    left:-120%;
+
+    top:0;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.4),
+        transparent
+    );
+
+    transition:.8s;
+
+}
+
+.btn-primary:hover::before,
+.btn-secondary:hover::before{
+
+    left:120%;
+
+}
+
+/* ==========================
+   NAVIGATION LINKS
+========================== */
+
+nav a{
+
+    position:relative;
+
+}
+
+nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-8px;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:#00D4FF;
+
+    transition:.4s;
+
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+.gallery-grid img{
+
+    transition:.6s;
+
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.08) rotate(1deg);
+
+    box-shadow:
+
+    0 0 30px rgba(0,212,255,.3);
+
+}
+
+/* ==========================
+   TIMELINE
+========================== */
+
+.timeline-card{
+
+    transition:.5s;
+
+}
+
+.timeline-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+
+    0 20px 50px rgba(0,212,255,.2);
+
+}
+
+/* ==========================
+   GLASS BOX
+========================== */
+
+.glass-box{
+
+    transition:.6s;
+
+}
+
+.glass-box:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 20px 60px rgba(0,212,255,.2);
+
+}
+
+/* ==========================
+   CONTACT BOX
+========================== */
+
+.contact-box{
+
+    animation:glow 5s infinite;
+
+}
+
+/* ==========================
+   SCROLL INDICATOR
+========================== */
+
+.scroll-indicator{
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+.scroll-indicator span{
+
+    width:30px;
+
+    height:55px;
+
+    border:2px solid white;
+
+    border-radius:30px;
+
+    display:block;
+
+    position:relative;
+
+}
+
+.scroll-indicator span::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    background:#00D4FF;
+
+    border-radius:50%;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    animation:scroll 2s infinite;
+
+}
+
+@keyframes scroll{
+
+    0%{
+
+        top:10px;
+        opacity:0;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        top:35px;
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================
+   BACKGROUND GRADIENT
+========================== */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:900px;
+
+    height:900px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(circle,
+    rgba(0,212,255,.08),
+    transparent);
+
+    top:-250px;
+
+    right:-200px;
+
+    animation:backgroundMove 12s infinite alternate;
+
+    z-index:-1;
+
+}
+
+@keyframes backgroundMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(80px);
+
+    }
+
+}
+
+/* ==========================
+   FADE UP
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+section{
+
+    animation:fadeUp 1s ease;
+
+}
+
+/* ==========================
+   ICON GLOW
+========================== */
+
+.floating-card i{
+
+    color:#00D4FF;
+
+    animation:iconGlow 2s infinite;
+
+}
+
+@keyframes iconGlow{
+
+    0%{
+
+        text-shadow:0 0 5px #00D4FF;
+
+    }
+
+    50%{
+
+        text-shadow:
+        0 0 25px #00D4FF;
+
+    }
+
+    100%{
+
+        text-shadow:0 0 5px #00D4FF;
+
+    }
+
+}

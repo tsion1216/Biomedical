@@ -6,367 +6,249 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Samrawit Bezani | Biomedical Engineer</title>
+    <title>Samrawit Bezani | Biomedical & Sales Engineer</title>
 
     <!-- Google Fonts -->
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
-
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
     <!-- AOS -->
-
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 
     <!-- CSS -->
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css\style.css">
+    <link rel="stylesheet" href="css\animations.css">
+    <link rel="stylesheet" href="css\responsive.css">
 
 </head>
 
 <body>
 
     <!-- ================= LOADER ================= -->
-
     <div id="loader">
-
         <div class="loader-content">
-
             <div class="ecg-line"></div>
-
             <h2>Initializing Medical Systems...</h2>
-
             <p>Please Wait</p>
-
         </div>
-
     </div>
 
     <!-- Mouse Glow -->
-
     <div class="cursor-glow"></div>
 
-    <!-- Floating Particles -->
-
-    <div id="particles"></div>
-
     <!-- ================= NAVIGATION ================= -->
-
     <header>
-
         <div class="logo">
-
             <span>SAMRAWIT</span>
-
         </div>
-
+        <!-- Add this line anywhere before </header> -->
+<input type="checkbox" id="menu-toggle" style="display:none;">
+<label for="menu-toggle" class="menu-icon"><i class="fa fa-bars"></i></label>
         <nav>
-
             <ul>
-
-                <li><a href="#">Home</a></li>
-
-                <li><a href="#">About</a></li>
-
-                <li><a href="#">Experience</a></li>
-
-                <li><a href="#">Services</a></li>
-
-                <li><a href="#">Gallery</a></li>
-
-                <li><a href="#">Contact</a></li>
-
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-
         </nav>
-
         <a href="#" class="nav-btn">
-
-            Download CV
-
+            <i class="fa-solid fa-download"></i> CV
         </a>
-
     </header>
 
-    <!-- ================= HERO ================= -->
-
-    <section class="hero">
+    <!-- ================= HERO (HOME) ================= -->
+    <section id="home" class="hero">
 
         <div class="hero-left">
-
             <p class="small-title">
-
-                Biomedical Technology Specialist
-
+                <i class="fa-solid fa-heart-pulse"></i> Biomedical Technology Specialist
             </p>
-
             <h1>
-
                 Engineering
-
                 <span>Healthcare</span>
-
                 Innovation
-
             </h1>
-
-            <div class="typing">
-
-                Biomedical Engineer |
-                Sales Engineer |
-                Service Engineer
-
-            </div>
-
+            <div class="typing"></div> <!-- JS will fill this -->
             <p class="hero-text">
-
                 Passionate biomedical engineer with expertise in medical equipment
                 installation, preventive maintenance, technical support, customer
                 consultation and healthcare technology solutions.
-
             </p>
-
             <div class="hero-buttons">
-
-                <a href="#" class="btn-primary">
-
-                    Explore Journey
-
+                <a href="#experience" class="btn-primary">
+                    <i class="fa-solid fa-arrow-right"></i> Explore Journey
                 </a>
-
-                <a href="#" class="btn-secondary">
-
-                    Contact Me
-
+                <a href="#contact" class="btn-secondary">
+                    <i class="fa-regular fa-envelope"></i> Contact Me
                 </a>
-
             </div>
-
             <div class="stats">
-
                 <div>
-
                     <h2>4+</h2>
-
                     <span>Years Experience</span>
-
                 </div>
-
                 <div>
-
                     <h2>500+</h2>
-
-                    <span>Professional Connections</span>
-
+                    <span>Connections</span>
                 </div>
-
                 <div>
-
                     <h2>3</h2>
-
                     <span>Companies</span>
-
                 </div>
-
             </div>
-
         </div>
 
         <!-- Right Side -->
-
         <div class="hero-right">
-
             <div class="circle-bg"></div>
-
             <div class="profile-card">
-
-                <img src="images/profile.png" alt="Profile">
-
+                <img src="photo_4_2026-07-11_15-10-02.jpg" alt="Samrawit Bezani Profile">
             </div>
-
             <div class="floating-card card1">
-
-                <i class="fa-solid fa-stethoscope"></i>
-
-                Biomedical
-
+                <i class="fa-solid fa-stethoscope"></i> Biomedical
             </div>
-
             <div class="floating-card card2">
-
-                <i class="fa-solid fa-screwdriver-wrench"></i>
-
-                Service
-
+                <i class="fa-solid fa-screwdriver-wrench"></i> Service
             </div>
-
             <div class="floating-card card3">
-
-                <i class="fa-solid fa-chart-line"></i>
-
-                Sales
-
+                <i class="fa-solid fa-chart-line"></i> Sales
             </div>
-
         </div>
+
+        <!-- 3D Canvas Background -->
+        <div id="three-bg"></div>
 
     </section>
 
-    <!-- Scroll -->
-
+    <!-- Scroll Indicator -->
     <div class="scroll-indicator">
-
         <span></span>
-
     </div>
 
-    <!-- ================= ABOUT PREVIEW ================= -->
-
-    <section class="about-preview">
-
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about-preview">
         <div class="glass-box" data-aos="fade-up">
-
-            <h2>
-
-                Who Am I?
-
-            </h2>
-
+            <h2>Who Am I?</h2>
             <p>
-
-                Combining biomedical engineering, technical expertise, sales,
-                installation, maintenance and customer relationship management to
-                deliver innovative healthcare technology solutions.
-
+                I'm <strong>Samrawit Bezani</strong>, a Biomedical Engineer graduate from <strong>Jimma University</strong> 
+                (BSc, 2015-2021). I bridge the gap between <strong>clinical engineering</strong> and 
+                <strong>commercial healthcare solutions</strong>. 
+                My expertise spans MATLAB, Java, Arduino, Proteus, and Microsoft Office.
             </p>
-
+            <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:25px;">
+                <span style="background:rgba(0,212,255,.1); padding:8px 20px; border-radius:50px; border:1px solid rgba(0,212,255,.2);">MATLAB</span>
+                <span style="background:rgba(0,212,255,.1); padding:8px 20px; border-radius:50px; border:1px solid rgba(0,212,255,.2);">Java</span>
+                <span style="background:rgba(0,212,255,.1); padding:8px 20px; border-radius:50px; border:1px solid rgba(0,212,255,.2);">Arduino</span>
+                <span style="background:rgba(0,212,255,.1); padding:8px 20px; border-radius:50px; border:1px solid rgba(0,212,255,.2);">Proteus</span>
+                <span style="background:rgba(0,212,255,.1); padding:8px 20px; border-radius:50px; border:1px solid rgba(0,212,255,.2);">MS Office</span>
+            </div>
         </div>
-
     </section>
 
-    <!-- ================= EXPERIENCE PREVIEW ================= -->
-
-    <section class="experience-preview">
-
-        <h2 data-aos="fade-up">
-
-            Career Journey
-
-        </h2>
-
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="experience-preview">
+        <h2 data-aos="fade-up">Career Journey</h2>
         <div class="timeline">
-
             <div class="timeline-card" data-aos="fade-right">
-
                 <h3>Wise Team PLC</h3>
-
-                <p>Biomedical Engineer</p>
-
+                <p><strong>Service Biomedical Engineer</strong></p>
+                <span style="color:var(--cyan); font-size:14px;">Aug 2021 - Jul 2023</span>
+                <p style="margin-top:15px; font-size:14px; color:#b8c6d4;">Installation and maintenance of medical equipment.</p>
             </div>
-
-            <div class="timeline-card" data-aos="fade-left">
-
+            <div class="timeline-card" data-aos="fade-up">
                 <h3>J Solution</h3>
-
-                <p>Sales & Service Engineer</p>
-
+                <p><strong>Sales & Service Engineer</strong></p>
+                <span style="color:var(--cyan); font-size:14px;">Sep 2023 - Nov 2024</span>
+                <p style="margin-top:15px; font-size:14px; color:#b8c6d4;">Biomedical instrumentation servicing and sales.</p>
             </div>
-
-            <div class="timeline-card" data-aos="fade-right">
-
+            <div class="timeline-card" data-aos="fade-left">
                 <h3>Amane Felema</h3>
-
-                <p>Technical Manager</p>
-
+                <p><strong>Sales & Service Engineer</strong></p>
+                <span style="color:var(--cyan); font-size:14px;">Jan 2025 - Present</span>
+                <p style="margin-top:15px; font-size:14px; color:#b8c6d4;">Sales, installation and service of medical equipment.</p>
             </div>
-
         </div>
-
     </section>
 
-    <!-- ================= WORK GALLERY PREVIEW ================= -->
-
-    <section class="gallery-preview">
-
-        <h2 data-aos="fade-up">
-
-            In The Field
-
-        </h2>
-
-        <div class="gallery-grid">
-
-            <img src="photo_1_2026-07-11_15-10-00.jpg" alt="">
-
-            <img src="photo_2_2026-07-11_15-10-01.jpg" alt="">
-
-            <img src="photo_3_2026-07-11_15-10-02.jpg" alt="">
-
-            <img src="photo_5_2026-07-11_15-10-02.jpg" alt="">
-
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="services-preview">
+        <h2 data-aos="fade-up">What I Deliver</h2>
+        <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:25px; max-width:1200px; margin:auto;">
+            <div class="service-card" data-aos="zoom-in">
+                <i class="fa-solid fa-toolbox" style="font-size:40px; color:var(--cyan);"></i>
+                <h3>Installation</h3>
+                <p>Expert setup & calibration of diagnostic and therapeutic equipment.</p>
+            </div>
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fa-solid fa-gears" style="font-size:40px; color:var(--cyan);"></i>
+                <h3>Maintenance</h3>
+                <p>Preventive & corrective maintenance to ensure 100% uptime.</p>
+            </div>
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fa-solid fa-handshake" style="font-size:40px; color:var(--cyan);"></i>
+                <h3>Sales Consulting</h3>
+                <p>Tailored medical equipment solutions for hospitals & clinics.</p>
+            </div>
+            <div class="service-card" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fa-solid fa-graduation-cap" style="font-size:40px; color:var(--cyan);"></i>
+                <h3>Training</h3>
+                <p>End-user training and clinical staff development programs.</p>
+            </div>
         </div>
+    </section>
 
+    <!-- ================= GALLERY ================= -->
+    <section id="gallery" class="gallery-preview">
+        <h2 data-aos="fade-up">In The Field</h2>
+        <div class="gallery-grid">
+            <img src="photo_1_2026-07-11_15-10-00.jpg" alt="Work 1" data-aos="flip-left">
+            <img src="photo_2_2026-07-11_15-10-01.jpg" alt="Work 2" data-aos="flip-left" data-aos-delay="100">
+            <img src="photo_3_2026-07-11_15-10-02.jpg" alt="Work 3" data-aos="flip-left" data-aos-delay="200">
+            <img src="photo_5_2026-07-11_15-10-02.jpg" alt="Work 4" data-aos="flip-left" data-aos-delay="300">
+        </div>
     </section>
 
     <!-- ================= CONTACT ================= -->
-
-    <section class="contact-preview">
-
-        <div class="contact-box">
-
-            <h2>
-
-                Let's Build Better Healthcare Together
-
-            </h2>
-
-            <a href="#" class="btn-primary">
-
-                Get In Touch
-
-            </a>
-
+    <section id="contact" class="contact-preview">
+        <div class="contact-box" data-aos="fade-up">
+            <h2>Let's Build Better Healthcare Together</h2>
+            <p style="margin-bottom:30px; color:#b8c6d4;">Reach out for collaborations, equipment inquiries, or career discussions.</p>
+            <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+                <a href="mailto:samrawit@example.com" class="btn-primary">
+                    <i class="fa-regular fa-envelope"></i> Email Me
+                </a>
+                <a href="#" class="btn-secondary">
+                    <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                </a>
+                <a href="#" class="btn-secondary">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
         </div>
-
     </section>
 
     <!-- ================= FOOTER ================= -->
-
     <footer>
-
-        <p>
-
-            © 2026 Samrawit Bezani.
-            Biomedical Engineer Portfolio.
-
-        </p>
-
+        <p>© 2026 Samrawit Bezani. Biomedical Engineer Portfolio.</p>
     </footer>
 
     <!-- ================= SCRIPTS ================= -->
-
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="js/main.js"></script>
-
-    <script src="js/particles.js"></script>
-
+    
+    <script src="css\js\main.js"></script>
+    <script src="css\js\particles.js"></script>
     <script src="js/animations.js"></script>
-    <script src="js/threeScene.js"></script>
-    <script src="js/story.js"></script>
+    <script src="css\js\threeScene.js"></script>
+    <script src="css\js\story.js"></script>
 
 </body>
 
